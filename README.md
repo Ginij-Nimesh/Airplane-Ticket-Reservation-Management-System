@@ -6,11 +6,12 @@ A Class XII Computer Science project (2025): A console-based **Python** and **My
 
 ## 📋 Table of Contents
 - [Features](#-features)
-- [Tech Stack](#-tech-stack)
-- [Database Setup (MySQL)](#-database-setup-mysql)
+- [Tech Stack](#tech-stack)
+- [Database Setup (MySQL)](#database-setup-mysql)
 - [Installation & Usage](#-installation--usage)
 - [Pricing Structure](#-pricing-structure)
 - [Project Files](#-project-files)
+
 
 ---
 
